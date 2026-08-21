@@ -2,8 +2,8 @@
   "formatVersion": 1,
   "source": "MoeSweeper",
   "catalogVersion": "2026-08-21",
-  "publishedAtUtc": "2026-08-21T03:48:36.700Z",
-  "checksum": "6b66b8c7fd998511eeece5f57cc599768dbf237e0ea1e4a59b9520dd982884d6",
+  "publishedAtUtc": "2026-08-21T04:03:43.512Z",
+  "checksum": "970a2087660f96cf2ea3d0ace622a17c0aa49403f321f40ba801753520d60dab",
   "sweeps": [
     {
       "name": "Essie The Style Icon Sweepstakes",
@@ -50,7 +50,7 @@
       "isActive": false
     },
     {
-      "name": "3\tFood Network / Warner Bros. Discovery\tFood Network Summer Flavors Giveaway\t$5",
+      "name": "Food Network Summer Flavors Giveaway",
       "url": "https://www.foodnetwork.com/sponsored/sweepstakes/summer-flavors",
       "canonicalEntryUrl": "https://foodnetwork.com/sponsored/sweepstakes/summer-flavors",
       "endDate": null,
@@ -144,7 +144,7 @@
       "isActive": false
     },
     {
-      "name": "6\tLufthansa\tThe Real $60 Ticket Sweepstakes\tTwo Lufthansa economy round-trip tickets from U.S. gateway to Germany + two Bundesliga tickets\tNot clearly visible in fetched excerpt\tU.S. residents implied by U.S. gateway terms; confirm on form before entry\tJuly 19",
+      "name": "The Real $60 Ticket Sweepstakes",
       "url": "https://www.lufthansa.com/us/en/local-page/real-soccer-experience.html",
       "canonicalEntryUrl": "https://lufthansa.com/us/en/local-page/real-soccer-experience.html",
       "endDate": null,
@@ -168,7 +168,7 @@
       "isActive": false
     },
     {
-      "name": "6\tLufthansa\tThe Real $60 Ticket Sweepstakes\tTwo Lufthansa economy round-trip tickets from U.S. gateway to Germany + two Bundesliga tickets\tNot clearly visible in fetched excerpt\tU.S. residents implied by U.S. gateway terms; confirm on form before entry\tJuly 19",
+      "name": "The Real $60 Ticket Sweepstakes",
       "url": "https://www.lufthansa.com/us/en/local-page/termsandconditions_ussoccersweepstakes",
       "canonicalEntryUrl": "https://lufthansa.com/us/en/local-page/termsandconditions_ussoccersweepstakes",
       "endDate": null,
@@ -1089,7 +1089,7 @@
       "isActive": false
     },
     {
-      "name": "8\tCallaway Golf\t2026 Callaway Quarterly Gift Card Sweepstakes\t$600 Callaway gift card per quarter\t18+\t50 U.S. + DC\tDec. 31",
+      "name": "2026 Callaway Quarterly Gift Card Sweepstakes",
       "url": "https://www.callawaygolf.com/gift-card-sweeps",
       "canonicalEntryUrl": "https://callawaygolf.com/gift-card-sweeps",
       "endDate": null,
@@ -1137,7 +1137,7 @@
       "isActive": false
     },
     {
-      "name": "3\tKellanova / U.S. Soccer\tScore For Your Pack – 2026 U.S. Soccer & Kellanova National Promotion\t$5",
+      "name": "Score For Your Pack – 2026 U.S. Soccer & Kellanova National Promotion",
       "url": "https://www.ittakesapack.com/",
       "canonicalEntryUrl": "https://promotions.kellanovaus.com/us/en/welcome.html",
       "endDate": null,
@@ -1159,7 +1159,7 @@
       "isActive": false
     },
     {
-      "name": "3\tKellanova / U.S. Soccer\tScore For Your Pack – 2026 U.S. Soccer & Kellanova National Promotion\t$5",
+      "name": "Score For Your Pack – 2026 U.S. Soccer & Kellanova National Promotion",
       "url": "https://www.kellanovaus.com/us/en/score-for-your-pack-2026-soccer-promo.html",
       "canonicalEntryUrl": "https://kellanovaus.com/us/en/score-for-your-pack-2026-soccer-promo.html",
       "endDate": null,
@@ -1249,7 +1249,7 @@
       "isActive": false
     },
     {
-      "name": "3\tPolaris Inc.\tSeize Your Summer Adventure Giveaway\tPolaris Adventures experience\t18+\t50 U.S. + D.C.\tJuly 31",
+      "name": "Seize Your Summer Adventure Giveaway",
       "url": "https://www.polaris.com/en-us/off-road/sweepstakes/seize-your-summer-adventure-giveaway/",
       "canonicalEntryUrl": "https://www.polaris.com/en-us/off-road/sweepstakes/seize-your-summer-adventure-giveaway/",
       "endDate": null,
@@ -1317,7 +1317,7 @@
       "isActive": false
     },
     {
-      "name": "2\tDaytona International Speedway\t2027 DAYTONA 500 Sweepstakes\t2027 DAYTONA 500 prize package\tAge of majority; 18+ minimum\t50 U.S. + D.C. + Canada",
+      "name": "2027 DAYTONA 500 Sweepstakes",
       "url": "https://www.daytonainternationalspeedway.com/daytona-500-sweepstakes/",
       "canonicalEntryUrl": "https://daytonainternationalspeedway.com/daytona-500-sweepstakes",
       "endDate": null,
@@ -1340,7 +1340,7 @@
       "isActive": false
     },
     {
-      "name": "2\tDaytona International Speedway\t2027 DAYTONA 500 Sweepstakes\t2027 DAYTONA 500 prize package\tAge of majority; 18+ minimum\t50 U.S. + D.C. + Canada",
+      "name": "2027 DAYTONA 500 Sweepstakes",
       "url": "https://www.daytonainternationalspeedway.com/daytona-500-sweepstakes-rules/",
       "canonicalEntryUrl": "https://daytonainternationalspeedway.com/daytona-500-sweepstakes-rules",
       "endDate": null,
@@ -1994,7 +1994,7 @@
       "isActive": false
     },
     {
-      "name": "6\t42 North Dental\tWin a Magical Family Cruise Vacation Sweepstakes\t$5",
+      "name": "Win a Magical Family Cruise Vacation Sweepstakes",
       "url": "https://app.viralsweep.com/sweeps/full/0ae6e2-227477?framed=1",
       "canonicalEntryUrl": "https://app.viralsweep.com/sweeps/full/0ae6e2-227477",
       "endDate": null,
@@ -2166,7 +2166,7 @@
       "isActive": true
     },
     {
-      "name": "3\tFood Network / Warner Bros. Discovery\tFood Network Summer Flavors Giveaway\t$5",
+      "name": "Food Network Summer Flavors Giveaway",
       "url": "https://www.foodnetwork.com/sponsored/sweepstakes/summer-flavors",
       "canonicalEntryUrl": "https://www.foodnetwork.com/sponsored/sweepstakes/summer-flavors",
       "endDate": null,
@@ -2209,7 +2209,7 @@
       "isActive": true
     },
     {
-      "name": "2\tPenguin Random House\tOffline Care Kit Sweepstakes\tOffline care kit/book-and-gift bundle",
+      "name": "Offline Care Kit Sweepstakes",
       "url": "https://sites.prh.com/offlinecarekitsweeps",
       "canonicalEntryUrl": "https://sites.prh.com/offlinecarekitsweeps",
       "endDate": null,
@@ -2228,7 +2228,7 @@
       "isActive": true
     },
     {
-      "name": "2\tPenguin Random House\tOffline Care Kit Sweepstakes\tOffline care kit/book-and-gift bundle",
+      "name": "Offline Care Kit Sweepstakes",
       "url": "https://sites.prh.com/offlinecarekitsweeps/rules",
       "canonicalEntryUrl": "https://sites.prh.com/offlinecarekitsweeps/rules",
       "endDate": null,
@@ -2289,7 +2289,7 @@
       "isActive": true
     },
     {
-      "name": "5\tIslandJon Vodka\tHalf Time Is Island Time\tTwo tickets to 2026 Soccer World Tournament semifinals",
+      "name": "Half Time Is Island Time",
       "url": "https://islandjon.com/win",
       "canonicalEntryUrl": "https://islandjon.com/win",
       "endDate": null,
@@ -2308,7 +2308,7 @@
       "isActive": true
     },
     {
-      "name": "6\tLufthansa\tThe Real $60 Ticket Sweepstakes\tTwo Lufthansa economy round-trip tickets from U.S. gateway to Germany + two Bundesliga tickets\tNot clearly visible in fetched excerpt\tU.S. residents implied by U.S. gateway terms; confirm on form before entry\tJuly 19",
+      "name": "The Real $60 Ticket Sweepstakes",
       "url": "https://www.lufthansa.com/us/en/local-page/real-soccer-experience.html",
       "canonicalEntryUrl": "https://www.lufthansa.com/us/en/local-page/real-soccer-experience.html",
       "endDate": null,
@@ -2331,7 +2331,7 @@
       "isActive": true
     },
     {
-      "name": "6\tLufthansa\tThe Real $60 Ticket Sweepstakes\tTwo Lufthansa economy round-trip tickets from U.S. gateway to Germany + two Bundesliga tickets\tNot clearly visible in fetched excerpt\tU.S. residents implied by U.S. gateway terms; confirm on form before entry\tJuly 19",
+      "name": "The Real $60 Ticket Sweepstakes",
       "url": "https://www.lufthansa.com/us/en/local-page/termsandconditions_ussoccersweepstakes",
       "canonicalEntryUrl": "https://www.lufthansa.com/us/en/local-page/termsandconditions_ussoccersweepstakes",
       "endDate": null,
@@ -3317,7 +3317,7 @@
       "isActive": true
     },
     {
-      "name": "8\tCallaway Golf\t2026 Callaway Quarterly Gift Card Sweepstakes\t$600 Callaway gift card per quarter\t18+\t50 U.S. + DC\tDec. 31",
+      "name": "2026 Callaway Quarterly Gift Card Sweepstakes",
       "url": "https://www.callawaygolf.com/gift-card-sweeps",
       "canonicalEntryUrl": "https://www.callawaygolf.com/gift-card-sweeps",
       "endDate": null,
@@ -3338,7 +3338,7 @@
       "isActive": true
     },
     {
-      "name": "1\tPenguin Random House\tMay Social 2026 Giveaway\tStack of six books",
+      "name": "May Social 2026 Giveaway",
       "url": "https://sites.prh.com/maysocial2026",
       "canonicalEntryUrl": "https://sites.prh.com/maysocial2026",
       "endDate": null,
@@ -3357,7 +3357,7 @@
       "isActive": true
     },
     {
-      "name": "1\tPenguin Random House\tMay Social 2026 Giveaway\tStack of six books",
+      "name": "May Social 2026 Giveaway",
       "url": "https://sites.prh.com/maysocial2026/rules",
       "canonicalEntryUrl": "https://sites.prh.com/maysocial2026/rules",
       "endDate": null,
@@ -3398,7 +3398,7 @@
       "isActive": true
     },
     {
-      "name": "3\tKellanova / U.S. Soccer\tScore For Your Pack – 2026 U.S. Soccer & Kellanova National Promotion\t$5",
+      "name": "Score For Your Pack – 2026 U.S. Soccer & Kellanova National Promotion",
       "url": "https://www.ittakesapack.com/",
       "canonicalEntryUrl": "https://www.ittakesapack.com/",
       "endDate": null,
@@ -3419,7 +3419,7 @@
       "isActive": false
     },
     {
-      "name": "3\tKellanova / U.S. Soccer\tScore For Your Pack – 2026 U.S. Soccer & Kellanova National Promotion\t$5",
+      "name": "Score For Your Pack – 2026 U.S. Soccer & Kellanova National Promotion",
       "url": "https://www.kellanovaus.com/us/en/score-for-your-pack-2026-soccer-promo.html",
       "canonicalEntryUrl": "https://www.kellanovaus.com/us/en/score-for-your-pack-2026-soccer-promo.html",
       "endDate": null,
@@ -3502,7 +3502,7 @@
       "isActive": true
     },
     {
-      "name": "3\tPolaris Inc.\tSeize Your Summer Adventure Giveaway\tPolaris Adventures experience\t18+\t50 U.S. + D.C.\tJuly 31",
+      "name": "Seize Your Summer Adventure Giveaway",
       "url": "https://www.polaris.com/en-us/off-road/sweepstakes/seize-your-summer-adventure-giveaway/",
       "canonicalEntryUrl": "https://www.polaris.com/en-us/off-road/sweepstakes/seize-your-summer-adventure-giveaway/",
       "endDate": null,
@@ -3566,7 +3566,7 @@
       "isActive": true
     },
     {
-      "name": "2\tDaytona International Speedway\t2027 DAYTONA 500 Sweepstakes\t2027 DAYTONA 500 prize package\tAge of majority; 18+ minimum\t50 U.S. + D.C. + Canada",
+      "name": "2027 DAYTONA 500 Sweepstakes",
       "url": "https://www.daytonainternationalspeedway.com/daytona-500-sweepstakes/",
       "canonicalEntryUrl": "https://www.daytonainternationalspeedway.com/daytona-500-sweepstakes/",
       "endDate": null,
@@ -3586,7 +3586,7 @@
       "isActive": false
     },
     {
-      "name": "2\tDaytona International Speedway\t2027 DAYTONA 500 Sweepstakes\t2027 DAYTONA 500 prize package\tAge of majority; 18+ minimum\t50 U.S. + D.C. + Canada",
+      "name": "2027 DAYTONA 500 Sweepstakes",
       "url": "https://www.daytonainternationalspeedway.com/daytona-500-sweepstakes-rules/",
       "canonicalEntryUrl": "https://www.daytonainternationalspeedway.com/daytona-500-sweepstakes-rules/",
       "endDate": null,
@@ -3716,7 +3716,7 @@
       "isActive": true
     },
     {
-      "name": "1\tPenguin Random House\tSherry Thomas Sweepstakes JUN26\t10 book prize packs; ARV $69 each\t18+\t50 U.S. + D.C.\tJune 30",
+      "name": "Sherry Thomas Sweepstakes JUN26",
       "url": "https://sites.prh.com/sherry-thomas-sweepstakes-jun26",
       "canonicalEntryUrl": "https://sites.prh.com/sherry-thomas-sweepstakes-jun26",
       "endDate": null,
@@ -3735,7 +3735,7 @@
       "isActive": true
     },
     {
-      "name": "1\tPenguin Random House\tSherry Thomas Sweepstakes JUN26\t10 book prize packs; ARV $69 each\t18+\t50 U.S. + D.C.\tJune 30",
+      "name": "Sherry Thomas Sweepstakes JUN26",
       "url": "https://sites.prh.com/sherry-thomas-sweepstakes-jun26/rules",
       "canonicalEntryUrl": "https://sites.prh.com/sherry-thomas-sweepstakes-jun26/rules",
       "endDate": null,
@@ -3864,7 +3864,7 @@
       "isActive": true
     },
     {
-      "name": "1\tPenguin Random House\tTo Dance with Death Finished Copy Giveaway\t5 copies of To Dance With Death",
+      "name": "To Dance with Death Finished Copy Giveaway",
       "url": "https://sites.prh.com/dance-with-death-finished-copy-giveaway",
       "canonicalEntryUrl": "https://sites.prh.com/dance-with-death-finished-copy-giveaway",
       "endDate": null,
@@ -3883,7 +3883,7 @@
       "isActive": true
     },
     {
-      "name": "1\tPenguin Random House\tTo Dance with Death Finished Copy Giveaway\t5 copies of To Dance With Death",
+      "name": "To Dance with Death Finished Copy Giveaway",
       "url": "https://sites.prh.com/dance-with-death-finished-copy-giveaway/rules",
       "canonicalEntryUrl": "https://sites.prh.com/dance-with-death-finished-copy-giveaway/rules",
       "endDate": null,
@@ -3902,7 +3902,7 @@
       "isActive": true
     },
     {
-      "name": "2\tPenguin Random House\tEric Carle Birthday Giveaway 2026\t2 Eric Carle book/merch prize packs\t18+\t50 U.S. + D.C.\tJuly 2",
+      "name": "Eric Carle Birthday Giveaway 2026",
       "url": "https://sites.prh.com/eric-carle-birthday-giveaway-2026",
       "canonicalEntryUrl": "https://sites.prh.com/eric-carle-birthday-giveaway-2026",
       "endDate": null,
@@ -3921,7 +3921,7 @@
       "isActive": true
     },
     {
-      "name": "2\tPenguin Random House\tEric Carle Birthday Giveaway 2026\t2 Eric Carle book/merch prize packs\t18+\t50 U.S. + D.C.\tJuly 2",
+      "name": "Eric Carle Birthday Giveaway 2026",
       "url": "https://sites.prh.com/eric-carle-birthday-giveaway-2026/rules",
       "canonicalEntryUrl": "https://sites.prh.com/eric-carle-birthday-giveaway-2026/rules",
       "endDate": null,
@@ -4239,7 +4239,7 @@
       "isActive": true
     },
     {
-      "name": "2\tPenguin Random House\tBLICK Art Materials x Contrapposto\tBook + BLICK sketch pad + drawing pencils; ARV $93.27\t18+\t50 U.S. + D.C.\tJuly 3",
+      "name": "BLICK Art Materials x Contrapposto",
       "url": "https://sites.prh.com/contrappostoblickgiveaway",
       "canonicalEntryUrl": "https://sites.prh.com/contrappostoblickgiveaway",
       "endDate": null,
@@ -4258,7 +4258,7 @@
       "isActive": true
     },
     {
-      "name": "2\tPenguin Random House\tBLICK Art Materials x Contrapposto\tBook + BLICK sketch pad + drawing pencils; ARV $93.27\t18+\t50 U.S. + D.C.\tJuly 3",
+      "name": "BLICK Art Materials x Contrapposto",
       "url": "https://sites.prh.com/contrappostoblickgiveaway/rules",
       "canonicalEntryUrl": "https://sites.prh.com/contrappostoblickgiveaway/rules",
       "endDate": null,
@@ -4409,7 +4409,7 @@
       "isActive": true
     },
     {
-      "name": "6\t42 North Dental\tWin a Magical Family Cruise Vacation Sweepstakes\t$5",
+      "name": "Win a Magical Family Cruise Vacation Sweepstakes",
       "url": "https://app.viralsweep.com/sweeps/full/0ae6e2-227477?framed=1",
       "canonicalEntryUrl": "https://app.viralsweep.com/sweeps/full/0ae6e2-227477?framed=1",
       "endDate": null,
@@ -4491,7 +4491,7 @@
       "isActive": true
     },
     {
-      "name": "1\tCooper’s Hawk Winery & Restaurants\t$250 Gift Card Sweepstakes\t$250 Cooper’s Hawk gift card for non-alcohol products\t21+\tU.S. + D.C.",
+      "name": "$250 Gift Card Sweepstakes",
       "url": "https://chwinery.com/lsm-giveaway",
       "canonicalEntryUrl": "https://chwinery.com/lsm-giveaway",
       "endDate": null,
@@ -4516,7 +4516,7 @@
       "isActive": false
     },
     {
-      "name": "2\tNHL Interactive CyberEnterprises\t2027 NHL All-Star Weekend Sweepstakes\t2027 NHL All-Star Weekend prize package\tAge of majority\t50 U.S. + D.C. + Canada\tAugust 4",
+      "name": "2027 NHL All-Star Weekend Sweepstakes",
       "url": "https://www.nhl.com/AllStar",
       "canonicalEntryUrl": "https://nhl.com/events/all-star",
       "endDate": null,
@@ -4541,7 +4541,7 @@
       "isActive": true
     },
     {
-      "name": "2\tNHL Interactive CyberEnterprises\t2027 NHL All-Star Weekend Sweepstakes\t2027 NHL All-Star Weekend prize package\tAge of majority\t50 U.S. + D.C. + Canada\tAugust 4",
+      "name": "2027 NHL All-Star Weekend Sweepstakes",
       "url": "https://www.nhl.com/fi/events/all-star/2026-27/sweepstakes-rules",
       "canonicalEntryUrl": "https://nhl.com/fi/events/all-star/2026-27/sweepstakes-rules",
       "endDate": null,
@@ -4565,7 +4565,7 @@
       "isActive": true
     },
     {
-      "name": "3\tPhoenix Raceway\tSummer Reading Program Sweepstakes\t4 grandstand tickets + 4 infield passes for NASCAR Cup Series race in Avondale",
+      "name": "Summer Reading Program Sweepstakes",
       "url": "https://www.phoenixraceway.com/summerreadingprogramsweepstakes",
       "canonicalEntryUrl": "https://phoenixraceway.com/summerreadingprogramsweepstakes",
       "endDate": null,
@@ -4587,7 +4587,7 @@
       "isActive": true
     },
     {
-      "name": "3\tPhoenix Raceway\tSummer Reading Program Sweepstakes\t4 grandstand tickets + 4 infield passes for NASCAR Cup Series race in Avondale",
+      "name": "Summer Reading Program Sweepstakes",
       "url": "https://www.phoenixraceway.com/summer-reading-program-sweepstakes-rules/",
       "canonicalEntryUrl": "https://phoenixraceway.com/summer-reading-program-sweepstakes-rules",
       "endDate": null,
@@ -4609,7 +4609,7 @@
       "isActive": true
     },
     {
-      "name": "3\tSLM Education Services LLC / Sallie\t$5",
+      "name": "$5",
       "url": "https://www.sallie.com/scholarships/grad-no-essay",
       "canonicalEntryUrl": "https://sallie.com/scholarships/grad-no-essay",
       "officialRulesUrl": "https://www.sallie.com/hubfs/2K-scholarship/2K-No-Essay-Scholarship-by-Sallie-Sweepstakes-Official-Rules.pdf",
@@ -4635,7 +4635,7 @@
       "isActive": false
     },
     {
-      "name": "3\tSLM Education Services LLC / Sallie\t$5",
+      "name": "$5",
       "url": "https://www.sallie.com/hubfs/2K-5k-scholarshiprules/5Ksweepstakesrules.pdf",
       "canonicalEntryUrl": "https://sallie.com/hubfs/2k-5k-scholarshiprules/5ksweepstakesrules.pdf",
       "endDate": null,
@@ -4658,7 +4658,7 @@
       "isActive": true
     },
     {
-      "name": "4\tCirca Resort & Casino / Athletics\tCirca Resort & Casino Giveaway\t2-night Circa Resort & Casino stay package; ARV $1",
+      "name": "Circa Resort & Casino Giveaway",
       "url": "https://athletics-homewin-giveaway-2026.circalasvegas.com/",
       "canonicalEntryUrl": "https://athletics-homewin-giveaway-2026.circalasvegas.com/",
       "endDate": null,
@@ -4679,7 +4679,7 @@
       "isActive": true
     },
     {
-      "name": "4\tCirca Resort & Casino / Athletics\tCirca Resort & Casino Giveaway\t2-night Circa Resort & Casino stay package; ARV $1",
+      "name": "Circa Resort & Casino Giveaway",
       "url": "https://www.mlb.com/athletics/sponsorship/official-rules/circa-resort-and-casino-giveaway",
       "canonicalEntryUrl": "https://mlb.com/athletics/sponsorship/official-rules/circa-resort-and-casino-giveaway",
       "endDate": null,
@@ -4704,7 +4704,7 @@
       "isActive": false
     },
     {
-      "name": "FL\tDecember 31",
+      "name": "December 31",
       "url": "https://victorybeer.com/taste-victory-sweeps-terms-2026/",
       "canonicalEntryUrl": "https://victorybeer.com/taste-victory-sweeps-terms-2026",
       "endDate": null,
@@ -4727,7 +4727,7 @@
       "isActive": false
     },
     {
-      "name": "5\tTLC / Warner Bros. Discovery\tTLC Summer Cash $5K Giveaway\t$5",
+      "name": "TLC Summer Cash $5K Giveaway",
       "url": "https://www.tlc.com/sweepstakes/summer-cash",
       "canonicalEntryUrl": "https://tlc.com/sweepstakes/summer-cash",
       "endDate": null,
@@ -4749,7 +4749,7 @@
       "isActive": true
     },
     {
-      "name": "6\tHGTV / Warner Bros. Discovery\tHGTV Home Sweet Home $5K Giveaway\t$5",
+      "name": "HGTV Home Sweet Home $5K Giveaway",
       "url": "https://www.hgtv.com/sweepstakes/home-sweet-home",
       "canonicalEntryUrl": "https://hgtv.com/sweepstakes/home-sweet-home",
       "endDate": null,
@@ -4773,7 +4773,7 @@
       "isActive": false
     },
     {
-      "name": "7\tCrown Imports / Corona\tCorona Beach Connect Sweepstakes\tMLB Beach Connect jersey prizes and grand prizes\t21+\t50 U.S. + D.C.\tAugust 26",
+      "name": "Corona Beach Connect Sweepstakes",
       "url": "https://www.coronausa.com/pages/b-c-2026",
       "canonicalEntryUrl": "https://coronausa.com/pages/b-c-2026",
       "endDate": null,
@@ -4798,7 +4798,7 @@
       "isActive": false
     },
     {
-      "name": "1\tCooper’s Hawk Winery & Restaurants\t$250 Gift Card Sweepstakes\t$250 Cooper’s Hawk gift card for non-alcohol products\t21+\tU.S. + D.C.",
+      "name": "$250 Gift Card Sweepstakes",
       "url": "https://chwinery.com/lsm-giveaway",
       "canonicalEntryUrl": "https://chwinery.com/lsm-giveaway",
       "endDate": null,
@@ -4822,7 +4822,7 @@
       "isActive": false
     },
     {
-      "name": "2\tNHL Interactive CyberEnterprises\t2027 NHL All-Star Weekend Sweepstakes\t2027 NHL All-Star Weekend prize package\tAge of majority\t50 U.S. + D.C. + Canada\tAugust 4",
+      "name": "2027 NHL All-Star Weekend Sweepstakes",
       "url": "https://www.nhl.com/AllStar",
       "canonicalEntryUrl": "https://www.nhl.com/AllStar",
       "endDate": null,
@@ -4844,7 +4844,7 @@
       "isActive": true
     },
     {
-      "name": "2\tNHL Interactive CyberEnterprises\t2027 NHL All-Star Weekend Sweepstakes\t2027 NHL All-Star Weekend prize package\tAge of majority\t50 U.S. + D.C. + Canada\tAugust 4",
+      "name": "2027 NHL All-Star Weekend Sweepstakes",
       "url": "https://www.nhl.com/fi/events/all-star/2026-27/sweepstakes-rules",
       "canonicalEntryUrl": "https://www.nhl.com/fi/events/all-star/2026-27/sweepstakes-rules",
       "endDate": null,
@@ -4865,7 +4865,7 @@
       "isActive": true
     },
     {
-      "name": "3\tPhoenix Raceway\tSummer Reading Program Sweepstakes\t4 grandstand tickets + 4 infield passes for NASCAR Cup Series race in Avondale",
+      "name": "Summer Reading Program Sweepstakes",
       "url": "https://www.phoenixraceway.com/summerreadingprogramsweepstakes",
       "canonicalEntryUrl": "https://www.phoenixraceway.com/summerreadingprogramsweepstakes",
       "endDate": null,
@@ -4884,7 +4884,7 @@
       "isActive": true
     },
     {
-      "name": "3\tPhoenix Raceway\tSummer Reading Program Sweepstakes\t4 grandstand tickets + 4 infield passes for NASCAR Cup Series race in Avondale",
+      "name": "Summer Reading Program Sweepstakes",
       "url": "https://www.phoenixraceway.com/summer-reading-program-sweepstakes-rules/",
       "canonicalEntryUrl": "https://www.phoenixraceway.com/summer-reading-program-sweepstakes-rules/",
       "endDate": null,
@@ -4903,7 +4903,7 @@
       "isActive": true
     },
     {
-      "name": "1\tPenguin Random House\tNow That We Don’t Talk Sweeps JUL26\t1 book; ARV $20\t18+\t50 U.S. + D.C.\tJuly 10",
+      "name": "Now That We Don’t Talk Sweeps JUL26",
       "url": "https://sites.prh.com/ntwdt-sweeps-jul26",
       "canonicalEntryUrl": "https://sites.prh.com/ntwdt-sweeps-jul26",
       "endDate": null,
@@ -4927,7 +4927,7 @@
       "isActive": true
     },
     {
-      "name": "1\tPenguin Random House\tNow That We Don’t Talk Sweeps JUL26\t1 book; ARV $20\t18+\t50 U.S. + D.C.\tJuly 10",
+      "name": "Now That We Don’t Talk Sweeps JUL26",
       "url": "https://sites.prh.com/ntwdt-sweeps-jul26/rules",
       "canonicalEntryUrl": "https://sites.prh.com/ntwdt-sweeps-jul26/rules",
       "endDate": null,
@@ -4949,7 +4949,7 @@
       "isActive": true
     },
     {
-      "name": "2\tPenguin Random House\tWHAT CAME WEST Sweepstakes\tBook + custom bandana; ARV $52\t18+\t50 U.S. + D.C.\tJuly 10",
+      "name": "WHAT CAME WEST Sweepstakes",
       "url": "https://sites.prh.com/whatcamewestsweepstakes",
       "canonicalEntryUrl": "https://sites.prh.com/whatcamewestsweepstakes",
       "endDate": null,
@@ -4971,7 +4971,7 @@
       "isActive": true
     },
     {
-      "name": "2\tPenguin Random House\tWHAT CAME WEST Sweepstakes\tBook + custom bandana; ARV $52\t18+\t50 U.S. + D.C.\tJuly 10",
+      "name": "WHAT CAME WEST Sweepstakes",
       "url": "https://sites.prh.com/whatcamewestsweepstakes/rules",
       "canonicalEntryUrl": "https://sites.prh.com/whatcamewestsweepstakes/rules",
       "endDate": null,
@@ -4993,7 +4993,7 @@
       "isActive": true
     },
     {
-      "name": "3\tSLM Education Services LLC / Sallie\t$5",
+      "name": "$5",
       "url": "https://www.sallie.com/scholarships/grad-no-essay",
       "canonicalEntryUrl": "https://www.sallie.com/scholarships/grad-no-essay",
       "endDate": null,
@@ -5017,7 +5017,7 @@
       "isActive": false
     },
     {
-      "name": "3\tSLM Education Services LLC / Sallie\t$5",
+      "name": "$5",
       "url": "https://www.sallie.com/hubfs/2K-5k-scholarshiprules/5Ksweepstakesrules.pdf",
       "canonicalEntryUrl": "https://www.sallie.com/hubfs/2K-5k-scholarshiprules/5Ksweepstakesrules.pdf",
       "endDate": null,
@@ -5037,7 +5037,7 @@
       "isActive": true
     },
     {
-      "name": "4\tCirca Resort & Casino / Athletics\tCirca Resort & Casino Giveaway\t2-night Circa Resort & Casino stay package; ARV $1",
+      "name": "Circa Resort & Casino Giveaway",
       "url": "https://athletics-homewin-giveaway-2026.circalasvegas.com/",
       "canonicalEntryUrl": "https://athletics-homewin-giveaway-2026.circalasvegas.com/",
       "endDate": null,
@@ -5058,7 +5058,7 @@
       "isActive": true
     },
     {
-      "name": "4\tCirca Resort & Casino / Athletics\tCirca Resort & Casino Giveaway\t2-night Circa Resort & Casino stay package; ARV $1",
+      "name": "Circa Resort & Casino Giveaway",
       "url": "https://www.mlb.com/athletics/sponsorship/official-rules/circa-resort-and-casino-giveaway",
       "canonicalEntryUrl": "https://www.mlb.com/athletics/sponsorship/official-rules/circa-resort-and-casino-giveaway",
       "endDate": null,
@@ -5082,7 +5082,7 @@
       "isActive": false
     },
     {
-      "name": "FL\tDecember 31",
+      "name": "December 31",
       "url": "https://victorybeer.com/taste-victory-sweeps-terms-2026/",
       "canonicalEntryUrl": "https://victorybeer.com/taste-victory-sweeps-terms-2026/",
       "endDate": null,
@@ -5104,7 +5104,7 @@
       "isActive": false
     },
     {
-      "name": "5\tTLC / Warner Bros. Discovery\tTLC Summer Cash $5K Giveaway\t$5",
+      "name": "TLC Summer Cash $5K Giveaway",
       "url": "https://www.tlc.com/sweepstakes/summer-cash",
       "canonicalEntryUrl": "https://www.tlc.com/sweepstakes/summer-cash",
       "endDate": null,
@@ -5123,7 +5123,7 @@
       "isActive": true
     },
     {
-      "name": "5\tTLC / Warner Bros. Discovery\tTLC Summer Cash $5K Giveaway\t$5",
+      "name": "TLC Summer Cash $5K Giveaway",
       "url": "https://xd.wayin.com/display/container/dc/fff0b49d",
       "canonicalEntryUrl": "https://xd.wayin.com/display/container/dc/fff0b49d",
       "endDate": null,
@@ -5142,7 +5142,7 @@
       "isActive": true
     },
     {
-      "name": "6\tHGTV / Warner Bros. Discovery\tHGTV Home Sweet Home $5K Giveaway\t$5",
+      "name": "HGTV Home Sweet Home $5K Giveaway",
       "url": "https://www.hgtv.com/sweepstakes/home-sweet-home",
       "canonicalEntryUrl": "https://www.hgtv.com/sweepstakes/home-sweet-home",
       "endDate": null,
@@ -5163,7 +5163,7 @@
       "isActive": true
     },
     {
-      "name": "7\tCrown Imports / Corona\tCorona Beach Connect Sweepstakes\tMLB Beach Connect jersey prizes and grand prizes\t21+\t50 U.S. + D.C.\tAugust 26",
+      "name": "Corona Beach Connect Sweepstakes",
       "url": "https://www.coronausa.com/pages/b-c-2026",
       "canonicalEntryUrl": "https://www.coronausa.com/pages/b-c-2026",
       "endDate": null,
@@ -5188,7 +5188,7 @@
       "isActive": false
     },
     {
-      "name": "1\tFirst Technology Federal Credit Union\tFirst Tech Training Tips Sweepstakes\t2 Hood To Coast merchandise vouchers",
+      "name": "First Tech Training Tips Sweepstakes",
       "url": "https://www.firsttechfed.com/htc",
       "canonicalEntryUrl": "https://firsttechfed.com/beyond",
       "endDate": null,
@@ -5211,7 +5211,7 @@
       "isActive": false
     },
     {
-      "name": "1\tFirst Technology Federal Credit Union\tFirst Tech Training Tips Sweepstakes\t2 Hood To Coast merchandise vouchers",
+      "name": "First Tech Training Tips Sweepstakes",
       "url": "https://www.firsttechfed.com/-/media/firsttech-web/documents/social/2026-htc-first-tech-training-tip-sweepstakes-rules.pdf",
       "canonicalEntryUrl": "https://firsttechfed.com/-/media/firsttech-web/documents/social/2026-htc-first-tech-training-tip-sweepstakes-rules.pdf",
       "endDate": null,
@@ -5234,7 +5234,7 @@
       "isActive": true
     },
     {
-      "name": "2\tBoyer’s Coffee\tBoyer’s Coffee Summer Sweepstakes\tColorado Rockies first-pitch/game experience; ARV $200\t18+\tU.S.\tJuly 31",
+      "name": "Boyer’s Coffee Summer Sweepstakes",
       "url": "https://www.boyerscoffee.com/rockies",
       "canonicalEntryUrl": "https://promotions.lpage.co/campaigns/4419131",
       "officialRulesUrl": "https://www.boyerscoffee.com/pages/first-pitch-rules",
@@ -5258,7 +5258,7 @@
       "isActive": true
     },
     {
-      "name": "3\tFUJIFILM North America / instax\t2026 FUJIFILM instax Capture the Joy Tour Sweepstakes\t10 instax mini 13 camera prize packages; ARV $117.94 each\t18+\t50 U.S. + D.C.\tAugust 9",
+      "name": "2026 FUJIFILM instax Capture the Joy Tour Sweepstakes",
       "url": "https://www.instaxus.com/sweepstakes/joy-tour26-rules/",
       "canonicalEntryUrl": "https://instaxus.com/sweepstakes/joy-tour26-rules",
       "officialRulesUrl": "https://www.instaxus.com/sweepstakes/joy-tour26-rules",
@@ -5282,7 +5282,7 @@
       "isActive": true
     },
     {
-      "name": "4\tFamily Dollar Stores",
+      "name": "Family Dollar Stores",
       "url": "https://www.familydollar.com/back-to-school-crayola-sweepstakes-fd",
       "canonicalEntryUrl": "https://familydollar.com/back-to-school-crayola-sweepstakes-fd",
       "endDate": null,
@@ -5307,7 +5307,7 @@
       "isActive": true
     },
     {
-      "name": "4\tFamily Dollar Stores",
+      "name": "Family Dollar Stores",
       "url": "https://www.familydollar.com/file/general/508_2026_Back_to_School_Sweepstakes_for_Teachers_Official_Rules.pdf",
       "canonicalEntryUrl": "https://familydollar.com/file/general/508_2026_back_to_school_sweepstakes_for_teachers_official_rules.pdf",
       "endDate": null,
@@ -5330,7 +5330,7 @@
       "isActive": true
     },
     {
-      "name": "5\tNCAA\tNCAA Women’s College Cup Ticket Giveaway\tNCAA Women’s College Cup ticket prize\tNot fully visible in retrieved excerpt\tU.S. residents; exact state limits not fully visible in excerpt\tAugust 1",
+      "name": "NCAA Women’s College Cup Ticket Giveaway",
       "url": "https://cloud.mail2.ncaa.com/officialruleswso",
       "canonicalEntryUrl": "https://cloud.mail2.ncaa.com/officialruleswso",
       "endDate": null,
@@ -5353,7 +5353,7 @@
       "isActive": true
     },
     {
-      "name": "6\tVerizon Value",
+      "name": "Verizon Value",
       "url": "http://straighttalkracingtour.com/",
       "canonicalEntryUrl": "https://straighttalkracingtour.com/",
       "endDate": null,
@@ -5376,7 +5376,7 @@
       "isActive": true
     },
     {
-      "name": "6\tVerizon Value",
+      "name": "Verizon Value",
       "url": "https://straighttalkracingtour.com/mustang-giveaway-official-rules",
       "canonicalEntryUrl": "https://straighttalkracingtour.com/mustang-giveaway-official-rules",
       "endDate": null,
@@ -5399,7 +5399,7 @@
       "isActive": true
     },
     {
-      "name": "1\tBaltimore Orioles Limited Partnership\tOrioles Sweepstakes\tTwo tickets to a 2026 Baltimore Orioles regular-season home game; ARV $150\t18+ or legal age of majority\tU.S.",
+      "name": "Orioles Sweepstakes",
       "url": "https://www.mlb.com/orioles/fans/sweepstakes/orioles-sweeps/rules",
       "canonicalEntryUrl": "https://mlb.com/orioles/fans/sweepstakes/orioles-sweeps/rules",
       "officialRulesUrl": "https://www.mlb.com/orioles/ballpark/ground-rules",
@@ -5425,7 +5425,7 @@
       "isActive": false
     },
     {
-      "name": "2\tDream Finders Homes",
+      "name": "Dream Finders Homes",
       "url": "https://www.mlb.com/milb/fans/dream-finders-homes/sweepstakes",
       "canonicalEntryUrl": "https://mlb.com/milb/fans/dream-finders-homes/sweepstakes",
       "endDate": null,
@@ -5450,7 +5450,7 @@
       "isActive": false
     },
     {
-      "name": "2\tDream Finders Homes",
+      "name": "Dream Finders Homes",
       "url": "https://www.mlb.com/milb/fans/dream-finders-homes/sweepstakes/rules",
       "canonicalEntryUrl": "https://mlb.com/milb/fans/dream-finders-homes/sweepstakes/rules",
       "endDate": null,
@@ -5475,7 +5475,7 @@
       "isActive": false
     },
     {
-      "name": "3\tSt. Louis Cardinals",
+      "name": "St. Louis Cardinals",
       "url": "https://www.mlb.com/cardinals/forms/my-cardinals-connection-sweepstakes",
       "canonicalEntryUrl": "https://mlb.com/cardinals/forms/my-cardinals-connection-sweepstakes",
       "officialRulesUrl": "https://www.mlb.com/cardinals/ballpark/ground-rules",
@@ -5543,7 +5543,7 @@
       "isActive": true
     },
     {
-      "name": "5\tChicago White Sox",
+      "name": "Chicago White Sox",
       "url": "https://www.mlb.com/whitesox/fans/ultimate-fan-sweepstakes",
       "canonicalEntryUrl": "https://mlb.com/whitesox/fans/ultimate-fan-sweepstakes",
       "officialRulesUrl": "https://www.mlb.com/whitesox/fans/ultimate-fan-sweepstakes/rules",
@@ -5569,7 +5569,7 @@
       "isActive": true
     },
     {
-      "name": "5\tChicago White Sox",
+      "name": "Chicago White Sox",
       "url": "https://www.mlb.com/whitesox/fans/ultimate-fan-sweepstakes/rules",
       "canonicalEntryUrl": "https://mlb.com/whitesox/fans/ultimate-fan-sweepstakes/rules",
       "endDate": null,
@@ -5594,7 +5594,7 @@
       "isActive": false
     },
     {
-      "name": "1\tFirst Technology Federal Credit Union\tFirst Tech Training Tips Sweepstakes\t2 Hood To Coast merchandise vouchers",
+      "name": "First Tech Training Tips Sweepstakes",
       "url": "https://www.firsttechfed.com/htc",
       "canonicalEntryUrl": "https://www.firsttechfed.com/htc",
       "endDate": null,
@@ -5616,7 +5616,7 @@
       "isActive": false
     },
     {
-      "name": "1\tFirst Technology Federal Credit Union\tFirst Tech Training Tips Sweepstakes\t2 Hood To Coast merchandise vouchers",
+      "name": "First Tech Training Tips Sweepstakes",
       "url": "https://www.firsttechfed.com/-/media/firsttech-web/documents/social/2026-htc-first-tech-training-tip-sweepstakes-rules.pdf",
       "canonicalEntryUrl": "https://www.firsttechfed.com/-/media/firsttech-web/documents/social/2026-htc-first-tech-training-tip-sweepstakes-rules.pdf",
       "endDate": null,
@@ -5636,7 +5636,7 @@
       "isActive": true
     },
     {
-      "name": "2\tBoyer’s Coffee\tBoyer’s Coffee Summer Sweepstakes\tColorado Rockies first-pitch/game experience; ARV $200\t18+\tU.S.\tJuly 31",
+      "name": "Boyer’s Coffee Summer Sweepstakes",
       "url": "https://www.boyerscoffee.com/rockies",
       "canonicalEntryUrl": "https://www.boyerscoffee.com/rockies",
       "endDate": null,
@@ -5656,7 +5656,7 @@
       "isActive": true
     },
     {
-      "name": "3\tFUJIFILM North America / instax\t2026 FUJIFILM instax Capture the Joy Tour Sweepstakes\t10 instax mini 13 camera prize packages; ARV $117.94 each\t18+\t50 U.S. + D.C.\tAugust 9",
+      "name": "2026 FUJIFILM instax Capture the Joy Tour Sweepstakes",
       "url": "https://www.instaxus.com/sweepstakes/joy-tour26-rules/",
       "canonicalEntryUrl": "https://www.instaxus.com/sweepstakes/joy-tour26-rules/",
       "endDate": null,
@@ -5676,7 +5676,7 @@
       "isActive": true
     },
     {
-      "name": "4\tFamily Dollar Stores",
+      "name": "Family Dollar Stores",
       "url": "https://www.familydollar.com/back-to-school-crayola-sweepstakes-fd",
       "canonicalEntryUrl": "https://www.familydollar.com/back-to-school-crayola-sweepstakes-fd",
       "endDate": null,
@@ -5700,7 +5700,7 @@
       "isActive": false
     },
     {
-      "name": "4\tFamily Dollar Stores",
+      "name": "Family Dollar Stores",
       "url": "https://www.familydollar.com/file/general/508_2026_Back_to_School_Sweepstakes_for_Teachers_Official_Rules.pdf",
       "canonicalEntryUrl": "https://www.familydollar.com/file/general/508_2026_Back_to_School_Sweepstakes_for_Teachers_Official_Rules.pdf",
       "endDate": null,
@@ -5720,7 +5720,7 @@
       "isActive": true
     },
     {
-      "name": "5\tNCAA\tNCAA Women’s College Cup Ticket Giveaway\tNCAA Women’s College Cup ticket prize\tNot fully visible in retrieved excerpt\tU.S. residents; exact state limits not fully visible in excerpt\tAugust 1",
+      "name": "NCAA Women’s College Cup Ticket Giveaway",
       "url": "https://cloud.mail2.ncaa.com/officialruleswso",
       "canonicalEntryUrl": "https://cloud.mail2.ncaa.com/officialruleswso",
       "endDate": null,
@@ -5740,7 +5740,7 @@
       "isActive": true
     },
     {
-      "name": "6\tVerizon Value",
+      "name": "Verizon Value",
       "url": "http://straighttalkracingtour.com/",
       "canonicalEntryUrl": "http://straighttalkracingtour.com/",
       "endDate": null,
@@ -5760,7 +5760,7 @@
       "isActive": true
     },
     {
-      "name": "6\tVerizon Value",
+      "name": "Verizon Value",
       "url": "https://straighttalkracingtour.com/mustang-giveaway-official-rules",
       "canonicalEntryUrl": "https://straighttalkracingtour.com/mustang-giveaway-official-rules",
       "endDate": null,
@@ -5780,7 +5780,7 @@
       "isActive": true
     },
     {
-      "name": "1\tBaltimore Orioles Limited Partnership\tOrioles Sweepstakes\tTwo tickets to a 2026 Baltimore Orioles regular-season home game; ARV $150\t18+ or legal age of majority\tU.S.",
+      "name": "Orioles Sweepstakes",
       "url": "https://www.mlb.com/orioles/fans/sweepstakes/orioles-sweeps",
       "canonicalEntryUrl": "https://www.mlb.com/orioles/fans/sweepstakes/orioles-sweeps",
       "endDate": null,
@@ -5804,7 +5804,7 @@
       "isActive": false
     },
     {
-      "name": "1\tBaltimore Orioles Limited Partnership\tOrioles Sweepstakes\tTwo tickets to a 2026 Baltimore Orioles regular-season home game; ARV $150\t18+ or legal age of majority\tU.S.",
+      "name": "Orioles Sweepstakes",
       "url": "https://www.mlb.com/orioles/fans/sweepstakes/orioles-sweeps/rules",
       "canonicalEntryUrl": "https://www.mlb.com/orioles/fans/sweepstakes/orioles-sweeps/rules",
       "endDate": null,
@@ -5828,7 +5828,7 @@
       "isActive": false
     },
     {
-      "name": "2\tDream Finders Homes",
+      "name": "Dream Finders Homes",
       "url": "https://www.mlb.com/milb/fans/dream-finders-homes/sweepstakes",
       "canonicalEntryUrl": "https://www.mlb.com/milb/fans/dream-finders-homes/sweepstakes",
       "endDate": null,
@@ -5852,7 +5852,7 @@
       "isActive": false
     },
     {
-      "name": "2\tDream Finders Homes",
+      "name": "Dream Finders Homes",
       "url": "https://www.mlb.com/milb/fans/dream-finders-homes/sweepstakes/rules",
       "canonicalEntryUrl": "https://www.mlb.com/milb/fans/dream-finders-homes/sweepstakes/rules",
       "endDate": null,
@@ -5876,7 +5876,7 @@
       "isActive": false
     },
     {
-      "name": "3\tSt. Louis Cardinals",
+      "name": "St. Louis Cardinals",
       "url": "https://www.mlb.com/cardinals/forms/my-cardinals-connection-sweepstakes",
       "canonicalEntryUrl": "https://www.mlb.com/cardinals/forms/my-cardinals-connection-sweepstakes",
       "endDate": null,
@@ -5898,7 +5898,7 @@
       "isActive": true
     },
     {
-      "name": "3\tSt. Louis Cardinals",
+      "name": "St. Louis Cardinals",
       "url": "https://www.mlb.com/cardinals/sponsorship/official-rules/my-cardinals-connection-sweepstakes",
       "canonicalEntryUrl": "https://www.mlb.com/cardinals/sponsorship/official-rules/my-cardinals-connection-sweepstakes",
       "endDate": null,
@@ -5964,7 +5964,7 @@
       "isActive": true
     },
     {
-      "name": "5\tChicago White Sox",
+      "name": "Chicago White Sox",
       "url": "https://www.mlb.com/whitesox/fans/ultimate-fan-sweepstakes",
       "canonicalEntryUrl": "https://www.mlb.com/whitesox/fans/ultimate-fan-sweepstakes",
       "endDate": null,
@@ -5986,7 +5986,7 @@
       "isActive": true
     },
     {
-      "name": "5\tChicago White Sox",
+      "name": "Chicago White Sox",
       "url": "https://www.mlb.com/whitesox/fans/ultimate-fan-sweepstakes/rules",
       "canonicalEntryUrl": "https://www.mlb.com/whitesox/fans/ultimate-fan-sweepstakes/rules",
       "endDate": null,
@@ -6398,7 +6398,7 @@
       "isActive": false
     },
     {
-      "name": "1\tKSAT / Graham Media Group\tGMSA July 2026 Road Trip Ready $500 Gift Card Sweepstakes\tOne $500 gift card\t18+\tLegal U.S. residents living within KSAT’s designated Texas television market area\tJuly 30",
+      "name": "GMSA July 2026 Road Trip Ready $500 Gift Card Sweepstakes",
       "url": "https://www.ksat.com/contests/2026/07/07/missed-the-june-giveaway-dont-worry-gmsa-road-trip-ready-is-back/",
       "canonicalEntryUrl": "https://ksat.com/contests/2026/07/07/missed-the-june-giveaway-dont-worry-gmsa-road-trip-ready-is-back",
       "officialRulesUrl": "https://www.ksat.com/contests/rules/2026/07/07/official-rules-gmsa-july-2026-road-trip-ready-500-gift-card-sweepstakes/",
@@ -6424,7 +6424,7 @@
       "isActive": false
     },
     {
-      "name": "1\tKSAT / Graham Media Group\tGMSA July 2026 Road Trip Ready $500 Gift Card Sweepstakes\tOne $500 gift card\t18+\tLegal U.S. residents living within KSAT’s designated Texas television market area\tJuly 30",
+      "name": "GMSA July 2026 Road Trip Ready $500 Gift Card Sweepstakes",
       "url": "https://www.ksat.com/contests/rules/2026/07/07/official-rules-gmsa-july-2026-road-trip-ready-500-gift-card-sweepstakes/",
       "canonicalEntryUrl": "https://ksat.com/contests/rules/2026/07/07/official-rules-gmsa-july-2026-road-trip-ready-500-gift-card-sweepstakes",
       "officialRulesUrl": "https://www.ksat.com/insider/?ref=/contests/rules/2026/07/07/official-rules-gmsa-july-2026-road-trip-ready-500-gift-card-sweepstakes/&reg_prompt=header_insider_button",
@@ -6450,7 +6450,7 @@
       "isActive": false
     },
     {
-      "name": "3\tGardena Nissan / Logic Automotive LLC\tGardena Nissan 4th of July Summer Giveaway\tTwo winners receive two Disneyland Resort tickets each; two winners receive a $100 prepaid gift card; total ARV $850\t18+\tCalifornia\tJuly 31",
+      "name": "Gardena Nissan 4th of July Summer Giveaway",
       "url": "https://www.gardenanissan.com/4thofjulygiveaway/",
       "canonicalEntryUrl": "https://www.gardenanissan.com/4thofjulygiveaway/",
       "endDate": null,
@@ -6914,7 +6914,7 @@
       "isActive": true
     },
     {
-      "name": "1\tKSAT / Graham Media Group\tGMSA July 2026 Road Trip Ready $500 Gift Card Sweepstakes\tOne $500 gift card\t18+\tLegal U.S. residents living within KSAT’s designated Texas television market area\tJuly 30",
+      "name": "GMSA July 2026 Road Trip Ready $500 Gift Card Sweepstakes",
       "url": "https://www.ksat.com/contests/2026/07/07/missed-the-june-giveaway-dont-worry-gmsa-road-trip-ready-is-back/",
       "canonicalEntryUrl": "https://www.ksat.com/contests/2026/07/07/missed-the-june-giveaway-dont-worry-gmsa-road-trip-ready-is-back/",
       "endDate": null,
@@ -6938,7 +6938,7 @@
       "isActive": false
     },
     {
-      "name": "1\tKSAT / Graham Media Group\tGMSA July 2026 Road Trip Ready $500 Gift Card Sweepstakes\tOne $500 gift card\t18+\tLegal U.S. residents living within KSAT’s designated Texas television market area\tJuly 30",
+      "name": "GMSA July 2026 Road Trip Ready $500 Gift Card Sweepstakes",
       "url": "https://www.ksat.com/contests/rules/2026/07/07/official-rules-gmsa-july-2026-road-trip-ready-500-gift-card-sweepstakes/",
       "canonicalEntryUrl": "https://www.ksat.com/contests/rules/2026/07/07/official-rules-gmsa-july-2026-road-trip-ready-500-gift-card-sweepstakes/",
       "endDate": null,
@@ -6962,7 +6962,7 @@
       "isActive": false
     },
     {
-      "name": "3\tGardena Nissan / Logic Automotive LLC\tGardena Nissan 4th of July Summer Giveaway\tTwo winners receive two Disneyland Resort tickets each; two winners receive a $100 prepaid gift card; total ARV $850\t18+\tCalifornia\tJuly 31",
+      "name": "Gardena Nissan 4th of July Summer Giveaway",
       "url": "https://www.gardenanissan.com/4thofjulygiveaway/",
       "canonicalEntryUrl": "https://www.gardenanissan.com/4thofjulygiveaway/",
       "endDate": null,
@@ -7004,7 +7004,7 @@
       "isActive": true
     },
     {
-      "name": "5\tCrown Imports LLC / Corona Sunbrew\tCorona Sunbrew “Live Like an Islander Beyond the Villa” Sweepstakes\tGrand prize: three-day/two-night Los Angeles trip for two with airfare",
+      "name": "Corona Sunbrew “Live Like an Islander Beyond the Villa” Sweepstakes",
       "url": "https://www.coronausa.com/pages/s-b-l-i",
       "canonicalEntryUrl": "https://www.coronausa.com/pages/s-b-l-i",
       "endDate": null,
@@ -7023,7 +7023,7 @@
       "isActive": true
     },
     {
-      "name": "1\tGovernment Employees Insurance Company / GEICO\tBanana Ball Championship Ticket Giveaway\tThree-day/two-night trip for four to the October 10",
+      "name": "Banana Ball Championship Ticket Giveaway",
       "url": "https://itfeelsgoodtogobananas.com/",
       "canonicalEntryUrl": "https://itfeelsgoodtogobananas.com/",
       "endDate": null,
@@ -7046,7 +7046,7 @@
       "isActive": true
     },
     {
-      "name": "2\tDonate Life Indiana / South Bend Cubs\tSouth Bend Cubs Autographed Bat Sweepstakes\tBaseball bat signed by the 2026 South Bend Cubs roster; ARV $200\t18+ or applicable age of majority\tSt. Joseph County",
+      "name": "South Bend Cubs Autographed Bat Sweepstakes",
       "url": "http://milb.com/south-bend/forms/sbcubs-bat-giveaway",
       "canonicalEntryUrl": "https://milb.com/south-bend/forms/sbcubs-bat-giveaway",
       "endDate": null,
@@ -7069,7 +7069,7 @@
       "isActive": true
     },
     {
-      "name": "2\tDonate Life Indiana / South Bend Cubs\tSouth Bend Cubs Autographed Bat Sweepstakes\tBaseball bat signed by the 2026 South Bend Cubs roster; ARV $200\t18+ or applicable age of majority\tSt. Joseph County",
+      "name": "South Bend Cubs Autographed Bat Sweepstakes",
       "url": "https://www.milb.com/south-bend/team/contests",
       "canonicalEntryUrl": "https://milb.com/south-bend/team/contests",
       "endDate": null,
@@ -7094,7 +7094,7 @@
       "isActive": true
     },
     {
-      "name": "1\tGovernment Employees Insurance Company / GEICO\tBanana Ball Championship Ticket Giveaway\tThree-day/two-night trip for four to the October 10",
+      "name": "Banana Ball Championship Ticket Giveaway",
       "url": "https://itfeelsgoodtogobananas.com/",
       "canonicalEntryUrl": "https://itfeelsgoodtogobananas.com/",
       "endDate": null,
@@ -7116,7 +7116,7 @@
       "isActive": true
     },
     {
-      "name": "2\tDonate Life Indiana / South Bend Cubs\tSouth Bend Cubs Autographed Bat Sweepstakes\tBaseball bat signed by the 2026 South Bend Cubs roster; ARV $200\t18+ or applicable age of majority\tSt. Joseph County",
+      "name": "South Bend Cubs Autographed Bat Sweepstakes",
       "url": "http://milb.com/south-bend/forms/sbcubs-bat-giveaway",
       "canonicalEntryUrl": "http://milb.com/south-bend/forms/sbcubs-bat-giveaway",
       "endDate": null,
@@ -7136,7 +7136,7 @@
       "isActive": true
     },
     {
-      "name": "2\tDonate Life Indiana / South Bend Cubs\tSouth Bend Cubs Autographed Bat Sweepstakes\tBaseball bat signed by the 2026 South Bend Cubs roster; ARV $200\t18+ or applicable age of majority\tSt. Joseph County",
+      "name": "South Bend Cubs Autographed Bat Sweepstakes",
       "url": "https://www.milb.com/south-bend/team/contests",
       "canonicalEntryUrl": "https://www.milb.com/south-bend/team/contests",
       "endDate": null,
@@ -8082,7 +8082,7 @@
       "isActive": false
     },
     {
-      "name": "2\tTides Baseball Club",
+      "name": "Tides Baseball Club",
       "url": "https://www.milb.com/norfolk/fans/playballkid",
       "canonicalEntryUrl": "https://milb.com/norfolk/fans/playballkid",
       "endDate": null,
@@ -8468,7 +8468,7 @@
       "isActive": false
     },
     {
-      "name": "1\tPenguin Random House LLC\tWin a Picture Book Poster Pack Sweepstakes\tTwenty-five winners each receive one picture-book poster pack; stated ARV $0.01 each\t18+\t50 U.S. states + D.C.\tAugust 3",
+      "name": "Win a Picture Book Poster Pack Sweepstakes",
       "url": "https://sites.prh.com/picture-book-poster-pack-giveaway-2026",
       "canonicalEntryUrl": "https://sites.prh.com/picture-book-poster-pack-giveaway-2026",
       "endDate": null,
@@ -8492,7 +8492,7 @@
       "isActive": true
     },
     {
-      "name": "2\tTides Baseball Club",
+      "name": "Tides Baseball Club",
       "url": "https://www.milb.com/norfolk/fans/playballkid",
       "canonicalEntryUrl": "https://www.milb.com/norfolk/fans/playballkid",
       "endDate": null,
@@ -8514,7 +8514,7 @@
       "isActive": true
     },
     {
-      "name": "3\tCincinnati Reds",
+      "name": "Cincinnati Reds",
       "url": "https://www.mlb.com/reds/fans/reds-kids/run-on",
       "canonicalEntryUrl": "https://www.mlb.com/reds/fans/reds-kids/run-on",
       "endDate": null,
@@ -8731,7 +8731,7 @@
       "isActive": true
     },
     {
-      "name": "1\tUtz Quality Foods",
+      "name": "Utz Quality Foods",
       "url": "https://www.utzsummer.com/",
       "canonicalEntryUrl": "https://utzsummer.com/",
       "endDate": null,
@@ -8754,7 +8754,7 @@
       "isActive": true
     },
     {
-      "name": "1\tUtz Quality Foods",
+      "name": "Utz Quality Foods",
       "url": "https://www.utzsnacks.com/pages/united-snacks-of-summer-2026-official-rules",
       "canonicalEntryUrl": "https://www.utzsnacks.com/pages/united-snacks-of-summer-2026-official-rules",
       "endDate": null,
@@ -8776,7 +8776,7 @@
       "isActive": true
     },
     {
-      "name": "2\tReal Good Foods\tReal Good Foods Sweepstakes\tCurrent entry-period prize: walking pad",
+      "name": "Real Good Foods Sweepstakes",
       "url": "https://app.viralsweep.com/sweeps/full/2267f5-222302?framed=1",
       "canonicalEntryUrl": "https://app.viralsweep.com/sweeps/full/2267f5-222302",
       "endDate": null,
@@ -8800,7 +8800,7 @@
       "isActive": false
     },
     {
-      "name": "2\tReal Good Foods\tReal Good Foods Sweepstakes\tCurrent entry-period prize: walking pad",
+      "name": "Real Good Foods Sweepstakes",
       "url": "https://realgoodfoods.com/pages/bazaarvoice-review-sweepstakes-rules",
       "canonicalEntryUrl": "https://realgoodfoods.com/pages/bazaarvoice-review-sweepstakes-rules",
       "endDate": null,
@@ -8895,7 +8895,7 @@
       "isActive": true
     },
     {
-      "name": "2\tTrinchero Family Wine and Spirits\t2026 New York Mets Sweepstakes\tTwo prizes",
+      "name": "2026 New York Mets Sweepstakes",
       "url": "https://www.tfewines.com/ny-mets-2026-sweepstakes-rules/",
       "canonicalEntryUrl": "https://tfewines.com/ny-mets-2026-sweepstakes-rules",
       "endDate": null,
@@ -8918,7 +8918,7 @@
       "isActive": true
     },
     {
-      "name": "1\tUtz Quality Foods",
+      "name": "Utz Quality Foods",
       "url": "https://www.utzsummer.com/",
       "canonicalEntryUrl": "https://www.utzsummer.com/",
       "endDate": null,
@@ -8938,7 +8938,7 @@
       "isActive": true
     },
     {
-      "name": "1\tUtz Quality Foods",
+      "name": "Utz Quality Foods",
       "url": "https://www.utzsnacks.com/pages/united-snacks-of-summer-2026-official-rules",
       "canonicalEntryUrl": "https://www.utzsnacks.com/pages/united-snacks-of-summer-2026-official-rules",
       "endDate": null,
@@ -8959,7 +8959,7 @@
       "isActive": true
     },
     {
-      "name": "2\tReal Good Foods\tReal Good Foods Sweepstakes\tCurrent entry-period prize: walking pad",
+      "name": "Real Good Foods Sweepstakes",
       "url": "https://app.viralsweep.com/sweeps/full/2267f5-222302?framed=1",
       "canonicalEntryUrl": "https://app.viralsweep.com/sweeps/full/2267f5-222302?framed=1",
       "endDate": null,
@@ -8981,7 +8981,7 @@
       "isActive": false
     },
     {
-      "name": "2\tReal Good Foods\tReal Good Foods Sweepstakes\tCurrent entry-period prize: walking pad",
+      "name": "Real Good Foods Sweepstakes",
       "url": "https://realgoodfoods.com/pages/bazaarvoice-review-sweepstakes-rules",
       "canonicalEntryUrl": "https://realgoodfoods.com/pages/bazaarvoice-review-sweepstakes-rules",
       "endDate": null,
@@ -9067,7 +9067,7 @@
       "isActive": false
     },
     {
-      "name": "2\tTrinchero Family Wine and Spirits\t2026 New York Mets Sweepstakes\tTwo prizes",
+      "name": "2026 New York Mets Sweepstakes",
       "url": "https://www.tfewines.com/ny-mets-2026-sweepstakes-rules/",
       "canonicalEntryUrl": "https://www.tfewines.com/ny-mets-2026-sweepstakes-rules/",
       "endDate": null,
@@ -9176,7 +9176,7 @@
       "isActive": true
     },
     {
-      "name": "1\tTopgolf Media",
+      "name": "Topgolf Media",
       "url": "https://topgolf.com/pepsi",
       "canonicalEntryUrl": "https://topgolf.com/pepsi",
       "endDate": null,
@@ -9200,7 +9200,7 @@
       "isActive": false
     },
     {
-      "name": "2\tBÉIS",
+      "name": "BÉIS",
       "url": "https://beistravel.attn.tv/p/2on/landing-page",
       "canonicalEntryUrl": "https://beistravel.attn.tv/p/2on/landing-page",
       "endDate": null,
@@ -9269,7 +9269,7 @@
       "isActive": false
     },
     {
-      "name": "4\tFifth Third Bank",
+      "name": "Fifth Third Bank",
       "url": "https://www.mlb.com/tigers/forms/comerica-bank-detroit-tigers-ticket-sweepstakes",
       "canonicalEntryUrl": "https://mlb.com/tigers/forms/comerica-bank-detroit-tigers-ticket-sweepstakes",
       "endDate": null,
@@ -9314,7 +9314,7 @@
       "isActive": true
     },
     {
-      "name": "1\tTopgolf Media",
+      "name": "Topgolf Media",
       "url": "https://topgolf.com/pepsi",
       "canonicalEntryUrl": "https://topgolf.com/pepsi",
       "endDate": null,
@@ -9337,7 +9337,7 @@
       "isActive": false
     },
     {
-      "name": "2\tBÉIS",
+      "name": "BÉIS",
       "url": "https://beistravel.attn.tv/p/2on/landing-page",
       "canonicalEntryUrl": "https://beistravel.attn.tv/p/2on/landing-page",
       "endDate": null,
@@ -9380,7 +9380,7 @@
       "isActive": false
     },
     {
-      "name": "4\tFifth Third Bank",
+      "name": "Fifth Third Bank",
       "url": "https://www.mlb.com/tigers/forms/comerica-bank-detroit-tigers-ticket-sweepstakes",
       "canonicalEntryUrl": "https://www.mlb.com/tigers/forms/comerica-bank-detroit-tigers-ticket-sweepstakes",
       "endDate": null,
