@@ -13,9 +13,16 @@ https://raw.githubusercontent.com/bseedx/53639sweeper/main/catalog.json
 
 ## What is in here
 
-`catalog.json` is a `MoeSweeper` catalog document: `formatVersion`, `source`,
+`catalog.json` is a `MicroSweeper` catalog document: `formatVersion`, `source`,
 `catalogVersion`, `publishedAtUtc`, a SHA-256 `checksum` over the records, and a
 `sweeps` array. Micro Sweeper verifies the checksum before applying anything.
+
+`source` must be exactly `MicroSweeper`. The client compares it before it reads
+anything else, so a wrong value is not a cosmetic label — the whole document is
+rejected, and the only fallback is a cache a fresh install does not have. This
+file said `MoeSweeper` from its first publish until 2026-09-09, so every install
+fetched all 426 records and used none of them. Never hand-edit the field to
+correct a mismatch: rebuild, so the `checksum` and the data stay reproducible.
 
 Each record carries sweepstakes metadata only — name, entry URL, official rules
 URL, frequency, entry limits, and audit notes.
