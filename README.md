@@ -1,4 +1,4 @@
-# 53639sweeper
+# Microsweeper catalog
 
 A public, read-only sweepstakes catalog for Micro Sweeper.
 
@@ -8,8 +8,12 @@ In Micro Sweeper open **Settings → LLM provider → Catalog URL**, paste the
 address below, save, then click **Update catalog** in the navigation bar.
 
 ```
-https://raw.githubusercontent.com/bseedx/53639sweeper/main/catalog.json
+https://raw.githubusercontent.com/bseedx/Microsweeper-catalog/main/catalog.json
 ```
+
+This repository was called `53639sweeper` until 26 December 2026. GitHub still
+answers at that address, and installs from before the change still use it, so
+never create another repository with the old name: that would cut them off.
 
 ## What is in here
 
