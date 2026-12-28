@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "checksum": "a89ef4a12306459559c293fadd7bb5fd8ed0313fdbddbce729bdf48e732028b6",
-  "catalogVersion": "2026-12-28T03:00:29.701Z",
+  "checksum": "2bd899726e5fb44e3ebb9bd066d021475aa194011010e687ba4e806ff33c11ff",
+  "catalogVersion": "2026-12-28T07:54:43.503Z",
   "items": [
     {
       "url": "https://page.cookiedelivery.com/free-tiffs-cookies/",
@@ -82,15 +82,17 @@
       "recurring": false
     },
     {
-      "url": "https://nortoncoev.com/giveaway",
+      "url": "https://nuageinteriorsusa.com/pages/us-giveaway",
       "categories": [
-        "Cars & Trucks"
+        "Gift Cards",
+        "Babies & Family",
+        "Furniture & Appliances"
       ],
-      "region": "US (excludes New York, Florida, Rhode Island)",
+      "region": "US (check state restrictions)",
       "ongoing": false,
       "recurring": false,
       "instant": false,
-      "verifiedAt": "2026-12-28T03:00:29.590Z"
+      "verifiedAt": "2026-12-28T07:54:43.210Z"
     }
   ]
 }

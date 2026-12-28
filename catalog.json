@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "source": "MicroSweeper",
-  "catalogVersion": "2026-12-28T03:00:29.701Z",
-  "publishedAtUtc": "2026-12-28T03:00:29.789Z",
-  "checksum": "a89ef4a12306459559c293fadd7bb5fd8ed0313fdbddbce729bdf48e732028b6",
+  "catalogVersion": "2026-12-28T07:54:43.503Z",
+  "publishedAtUtc": "2026-12-28T07:54:43.599Z",
+  "checksum": "2bd899726e5fb44e3ebb9bd066d021475aa194011010e687ba4e806ff33c11ff",
   "sweeps": [
     {
       "name": "Tiff's Treats Free Cookies for One Year Giveaway Sweepstakes",
@@ -147,17 +147,17 @@
       "isActive": true
     },
     {
-      "name": "Giveaway — Enter to Win the First Ripcord | Norton Co EV",
-      "url": "https://nortoncoev.com/giveaway",
-      "canonicalEntryUrl": "https://nortoncoev.com/giveaway",
-      "officialRulesUrl": "https://nortoncoev.com/giveaway/rules",
-      "endDate": "2027-06-01T03:59:00.000Z",
-      "frequency": "Daily",
+      "name": "Nuage Giveaway",
+      "url": "https://nuageinteriorsusa.com/pages/us-giveaway",
+      "canonicalEntryUrl": "https://nuageinteriorsusa.com/pages/us-giveaway",
+      "officialRulesUrl": "https://nuageinteriorsusa.com/pages/us-giveaway",
+      "endDate": "2027-02-01T04:59:00.000Z",
+      "frequency": "One Time",
       "requiredProfileKeys": [],
       "disqualifyingRequirements": [],
       "entryMethod": "Online",
-      "entryLimitPeriod": "Daily",
-      "entryLimitCount": 10,
+      "entryLimitPeriod": "One Time",
+      "entryLimitCount": 1,
       "entryLimitTimeZoneId": "America/New_York",
       "entryLimitIsRolling": false,
       "entryLimitSource": "Official rules",
