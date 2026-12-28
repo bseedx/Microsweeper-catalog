@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "source": "MicroSweeper",
-  "catalogVersion": "2026-12-28T07:54:43.503Z",
-  "publishedAtUtc": "2026-12-28T07:54:43.599Z",
-  "checksum": "2bd899726e5fb44e3ebb9bd066d021475aa194011010e687ba4e806ff33c11ff",
+  "catalogVersion": "2026-12-28T15:47:04.101Z",
+  "publishedAtUtc": "2026-12-28T15:47:54.670Z",
+  "checksum": "98c9c48c9f2054f61a3b45510263ed152b99e89daad1a4edf4d1d0aa00c420ae",
   "sweeps": [
     {
       "name": "Tiff's Treats Free Cookies for One Year Giveaway Sweepstakes",
@@ -43,25 +43,6 @@
       "entryLimitResetTime": "00:00",
       "entryLimitIsRolling": false,
       "entryLimitSource": "Rules",
-      "isActive": true
-    },
-    {
-      "name": "Driscoll’s Berry Birthday Sweepstakes 2026",
-      "url": "https://www.driscolls.com/Rewards-Birthday",
-      "canonicalEntryUrl": "https://www.driscolls.com/Rewards-Birthday",
-      "endDate": "2026-12-31",
-      "frequency": "One Time",
-      "requiredProfileKeys": [],
-      "disqualifyingRequirements": [],
-      "capabilityFlags": "CookieConsent,ProfileAutofill,ConfirmationDetection,AgeGate,SocialProfile,StateSelect,RulesTermsCheckbox,MarketingDecline,OfferDecline,FileUpload",
-      "capabilitySummary": "CookieConsent, AgeGate, SocialProfile, StateSelect, RulesTermsCheckbox, MarketingDecline, ManualUploadLikely",
-      "warningFlags": "ManualUploadLikely",
-      "entryLimitPeriod": "One Time",
-      "entryLimitCount": 1,
-      "entryLimitTimeZoneId": "Pacific Standard Time",
-      "entryLimitResetTime": "00:00",
-      "entryLimitIsRolling": false,
-      "entryLimitSource": "Import Hint",
       "isActive": true
     },
     {
