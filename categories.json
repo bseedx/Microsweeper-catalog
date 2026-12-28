@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "checksum": "6cb9f624c742db7cc33f9b150565ea2f376bfe19f1a64b16695f7f8e6865a1ad",
-  "catalogVersion": "2026-12-28T02:51:42.790Z",
+  "checksum": "a89ef4a12306459559c293fadd7bb5fd8ed0313fdbddbce729bdf48e732028b6",
+  "catalogVersion": "2026-12-28T03:00:29.701Z",
   "items": [
     {
       "url": "https://page.cookiedelivery.com/free-tiffs-cookies/",
@@ -80,6 +80,17 @@
       "ongoing": false,
       "instant": false,
       "recurring": false
+    },
+    {
+      "url": "https://nortoncoev.com/giveaway",
+      "categories": [
+        "Cars & Trucks"
+      ],
+      "region": "US (excludes New York, Florida, Rhode Island)",
+      "ongoing": false,
+      "recurring": false,
+      "instant": false,
+      "verifiedAt": "2026-12-28T03:00:29.590Z"
     }
   ]
 }
