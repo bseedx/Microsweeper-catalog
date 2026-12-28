@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "source": "MicroSweeper",
-  "catalogVersion": "2026-12-28T15:47:04.101Z",
-  "publishedAtUtc": "2026-12-28T15:47:54.670Z",
-  "checksum": "98c9c48c9f2054f61a3b45510263ed152b99e89daad1a4edf4d1d0aa00c420ae",
+  "catalogVersion": "2026-12-28T21:30:33.241Z",
+  "publishedAtUtc": "2026-12-28T21:33:06.821Z",
+  "checksum": "603232211060de44324825429e18e170915d8013cd8c5f0ed035b5036de93710",
   "sweeps": [
     {
       "name": "Tiff's Treats Free Cookies for One Year Giveaway Sweepstakes",
@@ -140,6 +140,23 @@
       "entryLimitPeriod": "One Time",
       "entryLimitCount": 1,
       "entryLimitTimeZoneId": "America/New_York",
+      "entryLimitIsRolling": false,
+      "entryLimitSource": "Official rules",
+      "isActive": true
+    },
+    {
+      "name": "Pennsylvania Free Roof Giveaway 2027 | Buccos Roofing",
+      "url": "https://buccosroofing.com/free-roof-giveaway-pittsburgh/",
+      "canonicalEntryUrl": "https://buccosroofing.com/free-roof-giveaway-pittsburgh/",
+      "officialRulesUrl": "https://buccosroofing.com/free-roof-giveaway-pittsburgh/",
+      "endDate": "2027-08-25",
+      "frequency": "One Time",
+      "requiredProfileKeys": [],
+      "disqualifyingRequirements": [],
+      "entryMethod": "Online",
+      "entryLimitPeriod": "One Time",
+      "entryLimitCount": 1,
+      "entryLimitTimeZoneId": "America/Chicago",
       "entryLimitIsRolling": false,
       "entryLimitSource": "Official rules",
       "isActive": true

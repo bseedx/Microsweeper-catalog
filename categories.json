@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "catalogVersion": "2026-12-28T15:47:04.101Z",
-  "checksum": "98c9c48c9f2054f61a3b45510263ed152b99e89daad1a4edf4d1d0aa00c420ae",
+  "catalogVersion": "2026-12-28T21:30:33.241Z",
+  "checksum": "603232211060de44324825429e18e170915d8013cd8c5f0ed035b5036de93710",
   "items": [
     {
       "url": "https://page.cookiedelivery.com/free-tiffs-cookies/",
@@ -82,6 +82,17 @@
       "recurring": false,
       "instant": false,
       "verifiedAt": "2026-12-28T20:16:37.279Z"
+    },
+    {
+      "url": "https://buccosroofing.com/free-roof-giveaway-pittsburgh/",
+      "categories": [
+        "Other Prizes"
+      ],
+      "region": "US (check state restrictions)",
+      "ongoing": false,
+      "recurring": false,
+      "instant": false,
+      "verifiedAt": "2026-12-28T21:30:33.241Z"
     }
   ]
 }
