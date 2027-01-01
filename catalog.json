@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "source": "MicroSweeper",
-  "catalogVersion": "2026-12-28T21:30:33.241Z",
-  "publishedAtUtc": "2026-12-28T21:33:06.821Z",
-  "checksum": "603232211060de44324825429e18e170915d8013cd8c5f0ed035b5036de93710",
+  "catalogVersion": "2027-01-01T17:20:13.089Z",
+  "publishedAtUtc": "2027-01-01T17:20:53.877Z",
+  "checksum": "5f1095e38b4845e6c887176c4423d17eb177ef708fe8c6c4ac00db7f4b99c5d1",
   "sweeps": [
     {
       "name": "Tiff's Treats Free Cookies for One Year Giveaway Sweepstakes",
@@ -22,27 +22,6 @@
       "entryLimitResetTime": "00:00",
       "entryLimitIsRolling": false,
       "entryLimitSource": "Import Hint",
-      "isActive": true
-    },
-    {
-      "name": "AriZona Legends Tour Sweeps",
-      "url": "https://drinkarizona.com/pages/arizona-x-hot-wheels-giveaway",
-      "canonicalEntryUrl": "https://drinkarizona.com/pages/arizona-x-hot-wheels-giveaway",
-      "endDate": "2026-12-31",
-      "frequency": "One Time",
-      "requiredProfileKeys": [],
-      "disqualifyingRequirements": [],
-      "capabilityFlags": "CookieConsent,ProfileAutofill,ConfirmationDetection,AgeGate,ProviderSelect,SocialProfile,StateSelect,RulesTermsCheckbox,MarketingDecline,OfferDecline,UpcLookup,FileUpload,CaptchaDetection,DailyFrequency",
-      "capabilitySummary": "CookieConsent, AgeGate, ProviderSelect, SocialProfile, StateSelect, RulesTermsCheckbox, MayNeedProductCode, ManualUploadLikely, ManualVerificationLikely",
-      "warningFlags": "MayNeedProductCode,ManualUploadLikely,ManualVerificationLikely",
-      "auditStatus": "Reachable",
-      "auditReason": "Successful run.",
-      "entryLimitPeriod": "One Time",
-      "entryLimitCount": 1,
-      "entryLimitTimeZoneId": "Eastern Standard Time",
-      "entryLimitResetTime": "00:00",
-      "entryLimitIsRolling": false,
-      "entryLimitSource": "Rules",
       "isActive": true
     },
     {
